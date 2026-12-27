@@ -4,7 +4,7 @@
 
 # Jordan Zavaleta
 
-**Estudiante de Ingeniería Geológica en la UNI · geofísica aplicada · GIS · software científico**
+**Estudiante de Ingeniería Geológica en la UNI · geociencias computacionales · geofísica aplicada · GIS · software científico**
 
 Funky! Powered by geoscience and [⑨](https://www.youtube.com/watch?v=CNAxjkyocsA) energy.
 

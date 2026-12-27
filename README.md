@@ -4,7 +4,7 @@
 
 # Jordan Zavaleta
 
-**Geological engineering student at UNI · applied geophysics · GIS · scientific software**
+**Geological engineering student at UNI · computational geosciences · applied geophysics · GIS · scientific software**
 
 Funky! Powered by geoscience and [⑨](https://www.youtube.com/watch?v=CNAxjkyocsA) energy.
 
@@ -19,7 +19,6 @@ and student outreach.
 [![Website](https://img.shields.io/badge/website-gisgeo.dev-2563eb)](https://gisgeo.dev)
 [![Location](https://img.shields.io/badge/location-Lima%2C%20Peru-7c3aed)](https://github.com/jordan-zav)
 [![Email](https://img.shields.io/badge/email-jordanzav%40gisgeo.dev-c2410c)](mailto:jordanzav@gisgeo.dev)
-[![License: GPL-3.0-or-later](https://img.shields.io/badge/projects-GPL--3.0--or--later-0f766e)](LICENSE)
 
 </div>
 
