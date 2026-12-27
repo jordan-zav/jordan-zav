@@ -30,17 +30,17 @@ with documentation that helps students, researchers and practitioners use them.
 
 ### Featured projects
 
-Explore Lithica's geoscience ecosystem, PetroPyQAPF's desktop workflow and my
+Explore Lithica's geoscience ecosystem, PetroStudio's desktop workflow and my
 open-source tools. Each project page explains its access and licensing terms.
 
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/jordan-zav/Lithica-Suite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/lithica-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/lithica.svg"><img src="assets/profile/lithica.svg" alt="Lithica Suite: fieldwork, geological mapping, technical reference and learning" width="420"></picture></a></td>
-    <td width="50%"><a href="https://gisgeo.dev/es/portfolio/petropyqapf/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/petropyqapf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/petropyqapf.svg"><img src="assets/profile/petropyqapf.svg" alt="PetroPyQAPF: IUGS-QAPF classification, CIPW and petrographic image review" width="420"></picture></a></td>
+    <td width="50%"><a href="https://gisgeo.dev/portfolio/petrostudio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/petrostudio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/petrostudio.svg"><img src="assets/profile/petrostudio.svg" alt="PetroStudio: IUGS-QAPF classification, CIPW and petrographic image review" width="420"></picture></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/jordan-zav/TerraWorkbench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/terraworkbench-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/terraworkbench.svg"><img src="assets/profile/terraworkbench.svg" alt="TerraWorkbench: gravity and magnetic processing, survey corrections and 3D inversion in QGIS" width="420"></picture></a></td>
-    <td width="50%"><a href="https://github.com/jordan-zav/GeoRamp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/georamp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/georamp.svg"><img src="assets/profile/georamp.svg" alt="GeoRamp: colour ramps, histograms and raster styling for QGIS" width="420"></picture></a></td>
+    <td width="50%"><a href="https://github.com/jordan-zav/MorphoDEM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/morphodem-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/morphodem.svg"><img src="assets/profile/morphodem.svg" alt="MorphoDEM: relief, micro-relief and geomorphometry from DEMs in QGIS" width="420"></picture></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/jordan-zav/MUSA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/musa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/musa.svg"><img src="assets/profile/musa.svg" alt="MUSA: global and local multifractal analysis with GIS products" width="420"></picture></a></td>
@@ -48,7 +48,7 @@ open-source tools. Each project page explains its access and licensing terms.
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/jordan-zav/GeoNormPy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/geonormpy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/geonormpy.svg"><img src="assets/profile/geonormpy.svg" alt="GeoNormPy: CIPW normative mineralogy from whole-rock chemistry" width="420"></picture></a></td>
-    <td width="50%"><a href="https://github.com/jordan-zav/Peruspatial-Hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/peruspatial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/peruspatial.svg"><img src="assets/profile/peruspatial.svg" alt="PeruSpatial Hub: official Peruvian geospatial services in QGIS" width="420"></picture></a></td>
+    <td width="50%"><a href="https://github.com/jordan-zav/GeoRamp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/georamp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile/georamp.svg"><img src="assets/profile/georamp.svg" alt="GeoRamp: colour ramps, histograms and raster styling for QGIS" width="420"></picture></a></td>
   </tr>
 </table>
 
@@ -56,7 +56,7 @@ open-source tools. Each project page explains its access and licensing terms.
 
 | Task | Project | What it produces |
 | --- | --- | --- |
-| Visualize terrain | [QGIS-RRIM](https://github.com/jordan-zav/QGIS-RRIM) | Slope, differential openness and RRIM RGB rasters |
+| Use official Peruvian data | [PeruSpatial Hub](https://github.com/jordan-zav/Peruspatial-Hub) | Official Peruvian geospatial services in QGIS |
 | Georeference a map | [GeoRefMaps](https://github.com/jordan-zav/GeoRefMaps) | Reviewed control points and a georeferenced GeoTIFF |
 | Convert coordinate tables | [PyTAB2GIS](https://github.com/jordan-zav/PyTAB2GIS) | Explicitly referenced GIS polygon deliverables |
 | Read field backups in QGIS | [Lithica Cloud Sync](https://github.com/jordan-zav/Lithica-Cloud-Sync) | Layers from Explorer and Mapper projects backed up to Google Drive |
@@ -71,13 +71,14 @@ available at [gisgeo.dev](https://gisgeo.dev).
 | --- | --- |
 | Applied geophysics | Magnetic and gravity processing, spectral filters, corrections and inversion workflows |
 | GIS | QGIS plugins, CRS-aware analysis, open geospatial services and reproducible delivery |
-| Geomorphometry | DEM derivatives, RRIM, terrain visualization and multiscale analysis |
+| Geomorphometry | DEM derivatives, terrain visualization and multiscale analysis |
 | Petrology | CIPW normative mineralogy and petrographically informed machine learning |
 | Remote sensing | ASTER/Landsat/DEM preparation, provenance and mineral-mapping inputs |
 | Scientific software | Transparent assumptions, testable algorithms and auditable outputs |
 
 ## Research, training and community
 
+- Uncertainty in magnetic inversion at Mt. Milligan, for the PDAC-SEG Student Minerals Colloquium 2027: [mt-milligan-mvi](https://github.com/jordan-zav/mt-milligan-mvi).
 - Undergraduate research at UNI on the impact of mine tailings on groundwater
   resources.
 - Applied work combining geophysical, LiDAR and optical data for archaeological
@@ -92,22 +93,11 @@ available at [gisgeo.dev](https://gisgeo.dev).
 
 ## Working principles
 
-- Preserve the original data and distinguish source evidence from derived products.
-- Make CRS, datum, units, scale and NoData assumptions explicit.
-- Separate successful software execution from scientific or geological validation.
-- Prefer open formats and reproducible manifests for GIS deliverables.
-- Ship tests, documentation and limitations alongside algorithms.
-- Attribute datasets, scientific methods and third-party software clearly.
+- Preserve original data and state CRS, datum, units and NoData.
+- Separate successful execution from geological validation.
+- Ship tests, limitations and attribution with the algorithms.
 
 ## Main tools
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="QGIS" src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white">
-  <img alt="GDAL" src="https://img.shields.io/badge/GDAL-5cae58?style=for-the-badge">
-  <img alt="Google Earth Engine" src="https://img.shields.io/badge/Earth%20Engine-4285f4?style=for-the-badge&logo=googleearth&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white">
-</p>
 
 Python · QGIS/PyQGIS · GDAL/Rasterio/GeoPandas · NumPy/SciPy · SimPEG ·
 Google Earth Engine · Astro/TypeScript · GitHub Actions
